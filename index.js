@@ -126,13 +126,13 @@ const createSimulator = async () => {
 
   const deviceAndRuntime = await inquirer.prompt([
     {
-      type: "list",
+      type: "select",
       name: "deviceType",
       message: "Choose the device type for your simulator:",
       choices: deviceTypeChoices,
     },
     {
-      type: "list",
+      type: "select",
       name: "runtime",
       message: "Choose the iOS runtime for your simulator:",
       choices: runtimeChoices,
@@ -246,7 +246,7 @@ const bootSimulator = async () => {
 
   const { udid } = await inquirer.prompt([
     {
-      type: "list",
+      type: "select",
       name: "udid",
       message: "Select a simulator to boot:",
       choices: choices,
@@ -285,7 +285,7 @@ const takeScreenshot = async () => {
 
   const { udid } = await inquirer.prompt([
     {
-      type: "list",
+      type: "select",
       name: "udid",
       message: "Select a simulator to take a screenshot of:",
       choices: choices,
