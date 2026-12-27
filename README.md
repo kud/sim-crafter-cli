@@ -10,6 +10,9 @@
 
 </div>
 
+> [!WARNING]
+> **This project is no longer maintained.** I've stopped using it, so it is archived and won't receive fixes. You're welcome to fork it.
+
 ## Features
 
 - **List simulators** — display all local simulator devices in a table with OS version, UDID, and boot state
